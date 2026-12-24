@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bulut Bilişim Ödevi</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 40px; background: #eef4ff; color: #12233d; }
+    button { font-size: 1.1rem; padding: 12px 24px; }
+  </style>
+</head>
+<body>
+  <h1>Merhaba Bulut!</h1>
+  <p>Bu site GitHub Pages ile yayınlandı.</p>
+  <p>Hazırlayan: <div Berkayemirelaslan=""></div></p>
+  <button onclick="goster()">Saati göster</button>
+  <p id="saat"></p>
+  <script>
+    function goster() {
+      document.getElementById("saat").textContent = new Date().toLocaleTimeString("tr-TR");
+    }
+  </script>
+</body>
+</html>
